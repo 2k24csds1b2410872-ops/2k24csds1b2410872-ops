@@ -32,13 +32,13 @@ Tech: Python, Sentence Transformers, MiniLM, Ollama
 A REST API providing Indian village and address data with search and autocomplete functionality, supported by database integration and caching.
 Tech: Node.js, Express.js, PostgreSQL, Prisma, Redis
 
-[View Project]([https://lnkd.in/p/gJ676dPX](https://github.com/2k24csds1b2410872-ops/india-village-api))
+[View Project](https://github.com/2k24csds1b2410872-ops/india-village-api)
 
 3. Karnya — Food Redistribution Platform
 A responsive platform prototype connecting food donors with NGOs and people in need, supporting donor registration, food listings, and request management.
 Tech: Add the actual technologies used in your project.
 
-[View Repository]([ADD_KARNYA_REPOSITORY_LINK](https://github.com/2k24csds1b2410872-ops/karnya-food-donation-platform))
+[View Repository](https://github.com/2k24csds1b2410872-ops/karnya-food-donation-platform)
 
 4. TwinSync AI
 An AI-powered wellness platform built during a 36-hour hackathon, featuring computer vision-based posture and joint detection.
