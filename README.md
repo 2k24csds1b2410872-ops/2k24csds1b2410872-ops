@@ -32,7 +32,7 @@ Tech: Python, Sentence Transformers, MiniLM, Ollama
 A REST API providing Indian village and address data with search and autocomplete functionality, supported by database integration and caching.
 Tech: Node.js, Express.js, PostgreSQL, Prisma, Redis
 
-[View Project](https://github.com/2k24csds1b2410872-ops/india-village-api)
+[View Repository](https://github.com/2k24csds1b2410872-ops/india-village-api)
 
 3. Karnya — Food Redistribution Platform
 A responsive platform prototype connecting food donors with NGOs and people in need, supporting donor registration, food listings, and request management.
@@ -52,7 +52,7 @@ Tech: Python, Pandas, NumPy, Scikit-learn, Data Visualization
 
 [View Repository](https://github.com/2k24csds1b2410872-ops/Heart-Disease-Prediction-System)
 
-7. Machine Learning Models Comparison
+6. Machine Learning Models Comparison
 A collection of machine learning practice projects exploring data preprocessing, exploratory data analysis (EDA), and machine learning algorithms using real-world datasets.
 Tech: Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
 
